@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Madify</string>
+    <string name="search_hint">Cari atau ketik alamat web…</string>
+    <string name="kawah_hidup_title">Kawah Hidup</string>
+    <string name="tab_bara">Tab Bara</string>
+    <string name="meter_api">Meter Api</string>
+</resources>
